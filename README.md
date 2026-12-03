@@ -4,11 +4,9 @@
 [![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/Hellboys87/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 [![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/Hellboys87/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 
-A tiny Node program that writes one short funny line to `/output/entry.txt` — the excuse a microwave gives when it stops heating food but keeps spinning:
+This repository holds a small Node program whose whole job is to file one excuse on behalf of a microwave. The plate still rotates and the interior light still glows, but the food comes back cold — and instead of admitting a fault, the appliance insists its job description has simply changed. Management, in its telling, watches the spinning and hands the actual warming to someone else.
 
-> "I'm not broken — I got promoted to management, so now I supervise the spinning and delegate the heating."
-
-Deadpan promotion logic: it still spins, it just delegates the heating to nobody.
+Running the program writes that single line to `/output/entry.txt` (or to the folder named by `MAKEFUN_OUTPUT_DIR`), ready for the head-to-head judging described on the bounty page.
 
 ## Run it
 
